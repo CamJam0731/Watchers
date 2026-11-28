@@ -79,7 +79,7 @@ _**Using Unreal Engine 5.5.4**_
       - Percent chance to ignore incoming damage (excludes fall damage)
     - Reaper Active Ability: Lagomorph Leap
       - Quick Dash, any direction (quick cooldown)
-  - [Medic] todo
+  - Angel [Medic] todo
     - Watcher Passive Ability:
       - todo
     - Watcher Active Ability:
