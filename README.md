@@ -85,10 +85,10 @@ _**Using Unreal Engine 5.5.4**_
     - Watcher Active Ability:
       - todo
     - Reaper Passive Ability:
-      - Heal over time
+      - todo <Heal over time?>
     - Reaper Active Ability:
-      - Single Heal (medium cooldown)
-      - Team Heal (long cooldown)
+      - todo <Single Heal (medium cooldown)?>
+      - <Team Heal (long cooldown)?>
   - Ghost [Utility] (too complicated for alpha)
     - Watcher Passive Ability: Astral Project
       - AI Reaper Companion
