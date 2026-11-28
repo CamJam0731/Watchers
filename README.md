@@ -79,16 +79,15 @@ _**Using Unreal Engine 5.5.4**_
       - Percent chance to ignore incoming damage (excludes fall damage)
     - Reaper Active Ability: Lagomorph Leap
       - Quick Dash, any direction (quick cooldown)
-  - Angel [Medic] todo
-    - Watcher Passive Ability:
-      - todo
-    - Watcher Active Ability:
-      - todo
-    - Reaper Passive Ability:
-      - todo <Heal over time?>
-    - Reaper Active Ability:
-      - todo <Single Heal (medium cooldown)?>
-      - <Team Heal (long cooldown)?>
+  - Angel [Medic]
+    - Watcher Passive Ability: Angelus Sanitatem
+      - Reaper health regen up to 75%
+    - Watcher Active Ability: Etheral Blessing
+      - 1 reaper can be revived after death without using materials
+    - Reaper Passive Ability: Hipocratic Expert
+      - Craft Healing items for less materials
+    - Reaper Active Ability: Harmonic Remedy
+      - Reapers in range heal, overheals deteriorate overtime
   - Ghost [Utility] (too complicated for alpha)
     - Watcher Passive Ability: Astral Project
       - AI Reaper Companion
