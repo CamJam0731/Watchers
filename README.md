@@ -44,12 +44,12 @@ _**Using Unreal Engine 5.5.4**_
  
 
 ## Specialists
-  - Empty [None]
+  - Empty [None] <Light Gray>
     - Watcher Passive Ability:
       - Reapers get 120% health
     - Reaper Passive Ability:
       - 200% HP
-  - Raven [Utility]
+  - Raven [Utility] <Purple>
     - Watcher Passive Ability: Sharp Eye
       - Outline materials when Reapers look at them
     - Watcher Active Ability: Scavenge
@@ -60,7 +60,7 @@ _**Using Unreal Engine 5.5.4**_
       - See Friendly Players through Walls
     - Reaper Active Ability: Adaptive Awareness
       - Ping all enemies within range
-  - Turtle [Tank]
+  - Turtle [Tank] <Green>
     - Watcher Passive Ability: Hard Shell
       - Reaper Shield
     - Watcher Active Ability: Painless Threshold
@@ -69,7 +69,7 @@ _**Using Unreal Engine 5.5.4**_
       - Each enemy in range loses 5% max health
     - Reaper Active Ability: Testudine Tolerance
       - Turtle gains all health enemies lose
- - Hare [Movement]
+ - Hare [Movement] <Yellow>
     - Watcher Passive Ability: Quick Footed
       - 25% Movement Increase for Reapers
     - Watcher Active Ability: Second Wind
@@ -79,7 +79,7 @@ _**Using Unreal Engine 5.5.4**_
       - Percent chance to ignore incoming damage (excludes fall damage)
     - Reaper Active Ability: Lagomorph Leap
       - Quick Dash, any direction (quick cooldown)
-  - Angel [Medic]
+  - Angel [Medic] <Red>
     - Watcher Passive Ability: Angelus Sanitatem
       - Reaper health regen up to 75%
     - Watcher Active Ability: Etheral Blessing
@@ -88,7 +88,7 @@ _**Using Unreal Engine 5.5.4**_
       - Craft Healing items for less materials
     - Reaper Active Ability: Harmonic Remedy
       - Reapers in range heal, overheals deteriorate overtime
-  - Ghost [Utility] (too complicated for alpha)
+  - Ghost [Utility] <Dark Gray> (too complicated for alpha)
     - Watcher Passive Ability: Astral Project
       - AI Reaper Companion
       - Heal Phantom (medium cooldown)
@@ -97,6 +97,13 @@ _**Using Unreal Engine 5.5.4**_
       - Can walk through certain doors/barricades
     - Reaper Active Ability: Plane Shift
       - Team Invisibility (long cooldown)
+  - Fox [Movement] <Orange> (Too many Specialists, cut from Alpha)
+    - Watcher Passive Ability: Canine Insight
+      - Reapers deal x2 Crit. Damage
+    - Watcher Active Ability: todo
+    - Reaper Passive Ability: Cunning Precision
+      - All hits are Crit.
+    - Reaper Active Ability: todo
 
 ## Classes
 - Movement
