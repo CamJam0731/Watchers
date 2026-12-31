@@ -100,10 +100,14 @@ _**Using Unreal Engine 5.5.4**_
   - Fox [Movement] \<Orange> (Too many Specialists, cut from Alpha)
     - Watcher Passive Ability: Canine Insight
       - Reapers deal x2 Crit. Damage
-    - Watcher Active Ability: todo
+    - Watcher Active Ability: Pack Tactics
+      - Reapers get 100% Crit. Chance for <>s
     - Reaper Passive Ability: Cunning Precision
       - All hits are Crit.
-    - Reaper Active Ability: todo
+    - Reaper Active Ability: Vulpine Vault
+      - Forward and Upward Leap
+      - Used mainly for parkour
+      - When an enemy is in range upon landing, deal a massive melee attack. 
 
 ## Classes
 - Movement
