@@ -88,7 +88,7 @@ _**Using Unreal Engine 5.5.4**_
       - Craft Healing items for less materials
     - Reaper Active Ability: Harmonic Remedy
       - Reapers in range heal, overheals deteriorate overtime
-  - Ghost [Utility] \<Dark Gray> (too complicated for alpha)
+  - Ghost [Utility] \<Dark Gray> (Too many Specialists, cut from Alpha)
     - Watcher Passive Ability: Astral Project
       - AI Reaper Companion
       - Heal Phantom (medium cooldown)
